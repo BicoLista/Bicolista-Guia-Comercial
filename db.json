@@ -1,0 +1,43 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Admin",
+      "email": "admin@bicolista.local",
+      "password": "admin",
+      "token": ""
+    }
+  ],
+  "businesses": [
+    {
+      "id": 101,
+      "name": "Eletricista do Bairro",
+      "category": "Serviços",
+      "city": "Araguaína",
+      "phone": "+55 63 9XXXX-XXXX",
+      "desc": "Instalação e reparos elétricos",
+      "photo": "",
+      "price": "R$ 80/h"
+    },
+    {
+      "id": 102,
+      "name": "Beleza Rápida",
+      "category": "Beleza",
+      "city": "Palmas",
+      "phone": "+55 63 9YYYY-YYYY",
+      "desc": "Cabelo, unhas e estética",
+      "photo": "",
+      "price": "R$ 60"
+    },
+    {
+      "id": 103,
+      "name": "Conserto PC",
+      "category": "TI",
+      "city": "Araguaína",
+      "phone": "+55 63 9ZZZZ-ZZZZ",
+      "desc": "Manutenção e formatação",
+      "photo": "",
+      "price": "R$ 120"
+    }
+  ]
+}

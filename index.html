@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="pt-BR">
+<head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/><title>BicoLista — Guia Comercial</title>
+<link rel="stylesheet" href="styles.min.css"/></head>
+<body>
+<header class="topbar"><div class="inner"><div class="brand"><span class="logo-dot"></span> BicoLista</div>
+  <div class="search"><input id="search" placeholder="Buscar serviços, profissionais ou cidade..." /></div>
+  <div class="actions">
+    <button id="exportBtn" class="button">Exportar</button>
+    <input id="importFile" type="file" accept="application/json" style="display:none"/>
+    <button id="fallbackToggle" class="button btn-ghost">Toggle Offline</button>
+    <button id="themeBtn" class="button btn-primary">Trocar tema</button>
+  </div>
+</div></header>
+<main class="container">
+  <section class="hero"><div><h1>Encontre serviços locais com rapidez</h1><p>Catálogo profissional com preços destacados — fácil de usar no celular.</p></div></section>
+
+  <div class="filters">
+    <select id="catFilter"></select>
+    <select id="cityFilter"></select>
+    <div class="spacer"></div>
+    <a class="button btn-primary" href="add_business.html">+ Cadastrar negócio</a>
+  </div>
+
+  <div id="catalog" class="list"></div>
+  <div class="footer small">BicoLista — Demo • API: <strong>http://localhost:8080</strong></div>
+</main>
+<script src="app_api.js"></script>
+</body></html>
